@@ -1,16 +1,111 @@
-## Hi there 👋
+## 👋 Owen Gabriel Maldonado Navarro
 
-<!--
-**owengabriel/owengabriel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🖥️ Técnico de Sistemas y Redes · 🎓 Estudiante de ASIR
 
-Here are some ideas to get you started:
+Estudiante de **Administración de Sistemas Informáticos en Red (ASIR)** con experiencia práctica en **soporte, sistemas, redes e infraestructura IT**, y me interesa mucho la **ciberseguridad**, además de la **inteligencia artificial**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📍 Valencia, España
+
+---
+
+## 👨‍💻 Sobre mí
+
+Actualmente curso **2º de ASIR en IES Abastos (Valencia)**, después de haber completado **Sistemas Microinformáticos y Redes (SMR)** en Progresa (2023-2025).
+
+Trabajo con:
+
+- 🖥️ Administración de sistemas Windows y Linux
+- 🌐 Redes LAN, TCP/IP, DHCP y DNS
+- 🔐 Active Directory y GPO
+- ⚙️ Virtualización y contenedores
+- 🐍 Scripting con Bash y Python
+- 🛠️ Soporte a usuarios y resolución de incidencias
+- 🏠 Homelab propio para practicar infraestructura real
+
+Mi objetivo es desarrollarme en **administración de sistemas, infraestructura y ciberseguridad**.
+
+---
+
+## 🛠️ Tecnologías & Herramientas
+
+| 💻 Sistemas Operativos | 🌐 Redes |
+|---|---|
+| ![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white) ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D4?style=for-the-badge&logo=windows&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white) ![Kali](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white) | ![TCP/IP](https://img.shields.io/badge/TCP%2FIP-333333?style=for-the-badge) ![DNS](https://img.shields.io/badge/DNS-333333?style=for-the-badge) ![DHCP](https://img.shields.io/badge/DHCP-333333?style=for-the-badge) ![LAN](https://img.shields.io/badge/LAN-333333?style=for-the-badge) |
+
+| ⚙️ Virtualización & Contenedores | 🖥️ Servidores & Servicios |
+|---|---|
+| ![Proxmox](https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white) ![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware&logoColor=white) ![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) | ![Active Directory](https://img.shields.io/badge/Active_Directory-0078D4?style=for-the-badge&logo=microsoft&logoColor=white) ![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white) ![Nextcloud](https://img.shields.io/badge/Nextcloud-0082C9?style=for-the-badge&logo=nextcloud&logoColor=white) ![Pi-hole](https://img.shields.io/badge/Pi--hole-96060C?style=for-the-badge&logo=pihole&logoColor=white) |
+
+| 🐍 Programación & Scripting | 🛡️ Ciberseguridad |
+|---|---|
+| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) | ![En aprendizaje](https://img.shields.io/badge/Ciberseguridad-en_aprendizaje-333333?style=for-the-badge) |
+
+---
+
+## 💼 Experiencia
+
+### 🏢 IES Patronato — Valencia
+
+**Técnico informático · Prácticas de SMR · 380 horas**
+
+- Soporte a usuarios
+- Instalación y mantenimiento de equipos Windows y macOS
+- Resolución de incidencias
+
+
+---
+
+## 🚀 Proyectos Destacados
+
+### 🏠 Homelab & Automatización
+
+**Proxmox VE · Ubuntu Server · Docker · Nextcloud · Pi-hole · NetBird · Telegram**
+
+Laboratorio propio de aprendizaje y experimentación:
+
+- 🖥️ Virtualización
+- 📦 Contenedores
+- 💾 Almacenamiento privado
+- 🌐 Redes privadas
+- 🛡️ Filtrado DNS
+- 🤖 Automatización
+- 📊 Monitorización
+- 🔑 Administración remota
+
+---
+
+## 🎓 Formación
+
+### 🎓 ASIR — IES Abastos, Valencia
+`2025 — Actualmente (2º curso)`
+
+### 💻 SMR — Progresa, Valencia
+`2023 — 2025`
+
+---
+
+## 📚 Actualmente
+
+- 🛡️ Me interesa mucho la ciberseguridad: estoy aprendiendo con laboratorios propios y un plan de estudio semanal
+- 🐧 Administración de Linux
+- 🌐 Redes e infraestructura
+- ⚙️ Virtualización y automatización
+- 🤖 Inteligencia artificial aplicada a IT
+
+Busco prácticas FCT de marzo a junio (500 h, con convenio) y trabajo de tardes: disponibilidad a partir de las 14:00, ya que estudio.
+
+---
+
+## 📫 Contacto
+
+📧 **Email:** owengabriel234@gmail.com
+
+💼 **LinkedIn:** https://www.linkedin.com/in/owen-gabriel-maldonado-navarro-566849348
+
+💻 **GitHub:** https://github.com/owengabriel
+
+---
+
+**Systems · Networks · Cybersecurity · Automation · AI**
+
+© 2026 Owen Gabriel Maldonado Navarro
