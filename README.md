@@ -57,6 +57,20 @@ Mi objetivo es desarrollarme en **administración de sistemas, infraestructura y
 
 ## 🚀 Proyectos Destacados
 
+### 🛡️ Ciberseguridad y análisis forense
+
+**Laboratorios propios · Análisis forense · Seguridad ofensiva y defensiva**
+
+Me interesa mucho la ciberseguridad y la practico en mis propios laboratorios:
+
+- 🔎 Análisis forense en varias ocasiones para recuperar y extraer información de discos duros y otros dispositivos
+- 🦠 Creación y análisis de malware/virus en entornos controlados de laboratorio, para entender cómo funcionan y cómo defenderse
+- 🛡️ Revisión de configuraciones y superficie expuesta en mis propios sistemas
+- 📊 Monitorización de infraestructura y detección de incidencias
+- 🤖 Automatización e inteligencia artificial aplicada a entornos técnicos
+
+> Todo el trabajo de seguridad lo realizo sobre sistemas propios o autorizados, con fines de aprendizaje.
+
 ### 🏠 Homelab & Automatización
 
 **Proxmox VE · Ubuntu Server · Docker · Nextcloud · Pi-hole · NetBird · Telegram**
